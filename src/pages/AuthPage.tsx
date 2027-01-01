@@ -208,16 +208,6 @@ export function AuthPage() {
             </button>
           </form>
 
-          <div className="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800">
-            <button
-              type="button"
-              onClick={handleDemo}
-              disabled={submitting}
-              className="w-full py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 text-sm font-medium text-slate-800 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 transition-colors"
-            >
-              Explore Guest Demonstration Mode
-            </button>
-          </div>
         </div>
 
         <p className="text-xs text-slate-500 dark:text-slate-400">
