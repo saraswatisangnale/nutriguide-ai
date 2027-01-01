@@ -1,0 +1,1525 @@
+# NutriGuide AI – Intelligent Nutrition and Personalized Diet Planning Assistant
+
+## ROLE AND RESPONSIBILITY
+
+Act as an expert full-stack software developer, AI integration engineer, database architect, UI/UX designer, and nutrition application specialist.
+
+Design and develop a complete, production-style, fully functional AI-powered web application named **NutriGuide AI – Intelligent Nutrition and Personalized Diet Planning Assistant**.
+
+This application is intended to be a third-year computer science major project with real-world utility, advanced AI integration, interactive features, personalized recommendations, and professional software architecture.
+
+Build an actual working application, not merely a landing page, static prototype, project proposal, or UI demonstration.
+
+The final project must be exportable as a complete source-code project that can be opened and executed locally in Visual Studio Code.
+
+---
+
+# 1. PROJECT OBJECTIVE
+
+NutriGuide AI is an intelligent nutrition and wellness management platform that helps users understand their nutritional requirements, generate personalized diet plans, track daily food consumption, discover healthy recipes, manage grocery expenses, and improve eating habits through artificial intelligence.
+
+The application should combine:
+
+- Artificial intelligence
+- Personalized nutrition planning
+- Food image recognition
+- Nutritional calculations
+- Food consumption tracking
+- Recipe generation
+- Health and wellness analytics
+- Budget-friendly meal planning
+- Interactive data visualization
+
+The system should provide personalized recommendations rather than generic diet suggestions.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following technology stack:
+
+## Frontend
+
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React Icons
+- Framer Motion
+- Recharts
+
+## Backend
+
+- Node.js
+- Express.js
+- TypeScript
+- REST API architecture
+- Zod for input and response validation
+
+## Database
+
+- SQLite
+- Prisma ORM
+- Database migrations
+- Relational database architecture
+
+## Authentication
+
+- JWT authentication
+- bcrypt password hashing
+- Secure authentication middleware
+- Protected routes
+- Persistent user sessions
+
+## Artificial Intelligence
+
+Support only:
+
+- Google Gemini API
+- xAI Grok API
+
+Use Gemini as the default AI provider and Grok as an optional alternative.
+
+The application must work independently with either provider.
+
+Do not integrate Ollama, DeepSeek, OpenAI API, Hugging Face models, or any other AI provider.
+
+## Development Environment
+
+- Visual Studio Code
+- npm package management
+- Environment variables
+- Git-compatible project structure
+
+---
+
+# 3. LANDING PAGE
+
+Create a modern and visually appealing landing page for NutriGuide AI.
+
+Include:
+
+- Professional NutriGuide AI logo
+- Navigation bar
+- Hero section
+- Interactive application preview
+- Key features
+- How it works section
+- Benefits of personalized nutrition
+- AI capabilities
+- Frequently asked questions
+- Login and registration buttons
+- Get Started button
+- Footer
+
+Hero headline:
+
+**Eat Smarter. Live Healthier. Powered by AI.**
+
+Supporting description:
+
+Your intelligent nutrition companion for personalized meal planning, smarter food choices, and sustainable healthy living.
+
+Use tasteful food-related visuals, subtle animations, and a premium health-tech design.
+
+---
+
+# 4. USER AUTHENTICATION
+
+Create functional authentication pages.
+
+Features:
+
+- User registration
+- User login
+- Logout
+- Confirm password validation
+- Show and hide password
+- Secure password hashing
+- Form validation
+- Protected dashboard routes
+- Persistent login sessions
+- Account management
+- Account deletion
+- Guest demonstration mode
+
+Every user's nutrition profile, chat history, meal plans, and health records must remain private and isolated.
+
+---
+
+# 5. PERSONALIZED USER ONBOARDING
+
+After registration, display an interactive multi-step onboarding questionnaire.
+
+## Step 1: Personal Information
+
+- Full name
+- Age
+- Height in centimeters
+- Weight in kilograms
+- Sex used for metabolic calculations, with an option not to specify
+
+## Step 2: Lifestyle Information
+
+- Sedentary
+- Lightly active
+- Moderately active
+- Very active
+- Extremely active
+- Occupation or lifestyle type
+- Exercise frequency
+
+## Step 3: Fitness Goals
+
+- Healthy weight management
+- Muscle building
+- Weight maintenance
+- Improved nutrition
+- General fitness
+- Improved eating habits
+
+## Step 4: Dietary Preferences
+
+- Vegetarian
+- Vegan
+- Eggetarian
+- Non-vegetarian
+- Jain
+- Gluten-free
+- Lactose-free
+
+Allow multiple compatible dietary restrictions.
+
+## Step 5: Health Considerations
+
+- Food allergies
+- Food intolerances
+- Relevant medical considerations
+- Foods to avoid
+
+Make sensitive information optional.
+
+## Step 6: Meal Preferences
+
+- Preferred cuisine
+- Meals per day
+- Daily food budget
+- Cooking time availability
+- Favorite foods
+- Disliked foods
+
+Include Indian regional cuisines such as Gujarati, Punjabi, South Indian, Maharashtrian, Bengali, and Rajasthani.
+
+Display an onboarding progress indicator and allow users to edit their answers later.
+
+---
+
+# 6. SMART NUTRITION CALCULATOR
+
+Create a dedicated nutrition assessment engine.
+
+Automatically calculate appropriate estimates for:
+
+- Body Mass Index (BMI)
+- Basal Metabolic Rate (BMR)
+- Total Daily Energy Expenditure (TDEE)
+- Daily calorie requirements
+- Protein requirements
+- Carbohydrate requirements
+- Fat requirements
+- Fiber requirements
+- Hydration requirements
+
+Use established formulas such as Mifflin-St Jeor for eligible adults.
+
+Implement calculations through deterministic backend functions rather than relying entirely on AI-generated numbers.
+
+Display:
+
+- Calculated values
+- Measurement units
+- Calculation methodology
+- Interpretation
+- Appropriate limitations
+
+Do not use adult calculation formulas for children or other unsuitable populations.
+
+---
+
+# 7. MAIN DASHBOARD
+
+Design a professional, interactive, responsive dashboard.
+
+Include the following sections:
+
+## Welcome Section
+
+- Personalized greeting
+- Current date
+- Daily wellness message
+- Quick AI assistant access
+
+## Nutrition Overview
+
+- Daily calories consumed
+- Estimated calorie target
+- Protein intake
+- Carbohydrate intake
+- Fat intake
+- Fiber intake
+
+Use interactive circular progress indicators and progress bars.
+
+## Today's Meal Plan
+
+Display:
+
+- Breakfast
+- Lunch
+- Dinner
+- Snacks
+
+Include meal completion status and quick food logging.
+
+## Water Intake
+
+- Daily hydration progress
+- Quick-add water buttons
+- Hydration history
+
+## Analytics
+
+- Weekly calorie consumption chart
+- Macronutrient distribution chart
+- Weight trend chart
+- Meal consistency chart
+
+## Smart Recommendations
+
+Display recommendations based on the user's actual profile and recorded food consumption.
+
+## Quick Actions
+
+- Ask AI
+- Scan Food
+- Log Meal
+- Generate Diet Plan
+- Generate Recipe
+- Add Water
+- View Grocery List
+
+Avoid clutter and prioritize frequently used information.
+
+---
+
+# 8. AI NUTRITION CHATBOT
+
+Create an intelligent conversational assistant named **NutriGuide Assistant**.
+
+Integrate the chatbot using either Google Gemini API or xAI Grok API.
+
+The chatbot must understand the user's relevant profile information and conversation context.
+
+## Capabilities
+
+- Personalized nutrition guidance
+- Healthy meal suggestions
+- Diet planning
+- Recipe recommendations
+- Food substitutions
+- Nutrition explanations
+- Grocery recommendations
+- Budget-friendly meals
+- Indian food recommendations
+- Healthy eating habits
+- General fitness nutrition guidance
+
+## Example Questions
+
+- Suggest a high-protein vegetarian breakfast.
+- Create a balanced Indian meal plan.
+- What can I eat instead of rice?
+- Suggest healthy meals within ₹150 per day.
+- Compare paneer, tofu, and soya chunks.
+- Suggest a healthy pre-workout snack.
+- What can I cook using potatoes, tomatoes, and rice?
+- Suggest affordable sources of protein for students.
+
+## Chat Interface Features
+
+- Real-time streaming responses
+- Typing indicator
+- Conversation history
+- New chat button
+- Rename conversations
+- Delete conversations
+- Suggested prompts
+- Markdown rendering
+- Copy response
+- Regenerate response
+- Voice input
+- Text-to-speech
+- Stop generation button
+- Automatic scrolling
+- Responsive chat layout
+
+Create a premium conversational interface with clear user and assistant messages.
+
+Do not generate unsupported nutritional claims or fabricated medical information.
+
+---
+
+# 9. AI PERSONALIZED DIET PLAN GENERATOR
+
+Develop an intelligent diet planning module that generates personalized meal plans.
+
+Use the user's:
+
+- Age
+- Height
+- Weight
+- Activity level
+- Fitness goals
+- Estimated nutrition requirements
+- Dietary preferences
+- Allergies
+- Food restrictions
+- Budget
+- Preferred cuisine
+- Cooking availability
+
+## Diet Plan Options
+
+- One-day diet plan
+- Seven-day diet plan
+- Custom meal plan
+- Budget-friendly meal plan
+- High-protein meal plan
+- Vegetarian meal plan
+- Balanced Indian meal plan
+
+## Meal Categories
+
+- Breakfast
+- Mid-morning snack
+- Lunch
+- Evening snack
+- Dinner
+
+## Meal Card Information
+
+Each meal must display:
+
+- Meal name
+- Food items
+- Portion sizes
+- Estimated calories
+- Protein
+- Carbohydrates
+- Fat
+- Fiber
+- Estimated cost
+- Preparation instructions
+- Alternative food options
+
+## Interactive Features
+
+- Generate new meal plan
+- Regenerate individual meals
+- Replace specific foods
+- Adjust serving sizes
+- Save meal plans
+- Mark meals as consumed
+- Add meals to food diary
+- Download meal plan as PDF
+- Print meal plan
+- Generate grocery list
+
+Validate generated plans against declared dietary restrictions and allergies before displaying them.
+
+Use structured AI responses validated by the backend.
+
+---
+
+# 10. AI FOOD IMAGE RECOGNITION
+
+Create a dedicated feature called **AI Food Scanner**.
+
+Allow users to:
+
+- Upload food images
+- Capture photographs using a camera
+- Preview selected images
+- Submit images for AI analysis
+
+Use a vision-capable Gemini or Grok model.
+
+## Analysis Results
+
+Display:
+
+- Identified food items
+- Possible ingredients
+- Estimated portion size
+- Estimated calories
+- Protein
+- Carbohydrates
+- Fat
+- Fiber, where reasonably available
+- Nutritional observations
+- Suggested alternatives
+- Estimation limitations
+
+Display the uploaded photograph alongside the analysis.
+
+Allow users to manually correct identified foods and serving sizes before adding them to their food diary.
+
+Clearly indicate that image-based nutritional calculations are estimates.
+
+Never claim that a photograph can reliably detect hidden ingredients or food allergens.
+
+If the selected AI model does not support image analysis, provide an appropriate message and allow switching to a configured vision-capable model.
+
+---
+
+# 11. SMART BARCODE SCANNER
+
+Integrate the Open Food Facts API.
+
+Allow users to scan packaged food barcodes using their device camera or manually enter a barcode number.
+
+Retrieve and display available information:
+
+- Product name
+- Brand
+- Product image
+- Ingredients
+- Calories
+- Protein
+- Carbohydrates
+- Fat
+- Sugar
+- Sodium
+- Nutrition label
+- Available allergen information
+
+Allow users to add the product directly to their food diary.
+
+If the barcode is not found, provide manual food entry.
+
+Do not invent unavailable product information.
+
+---
+
+# 12. DAILY FOOD AND CALORIE TRACKER
+
+Create a comprehensive food diary.
+
+Users should be able to:
+
+- Search for foods
+- Add food manually
+- Add food using image recognition
+- Add packaged food using barcode scanning
+- Select serving sizes
+- Modify food quantities
+- Edit food entries
+- Delete food entries
+- Save frequently consumed foods
+- Copy meals from previous days
+
+Organize food entries into:
+
+- Breakfast
+- Lunch
+- Dinner
+- Snacks
+
+Automatically calculate daily nutritional totals.
+
+Display:
+
+- Calories consumed
+- Estimated calorie target
+- Protein intake
+- Carbohydrate intake
+- Fat intake
+- Fiber intake
+
+Use reliable nutritional sources such as Open Food Facts, USDA FoodData Central where configured, and a documented curated Indian food dataset.
+
+Clearly distinguish verified nutritional data from AI-generated estimates.
+
+---
+
+# 13. WATER INTAKE TRACKER
+
+Create an interactive hydration tracking module.
+
+Features:
+
+- Personalized hydration estimate
+- Custom daily water target
+- Quick-add 100 ml
+- Quick-add 250 ml
+- Quick-add 500 ml
+- Custom quantity
+- Undo or delete entries
+- Daily water history
+- Weekly hydration chart
+- Optional hydration reminders
+
+Create an animated water bottle or water-level visualization.
+
+Allow users with prescribed fluid restrictions to disable personalized hydration recommendations.
+
+---
+
+# 14. AI RECIPE GENERATOR
+
+Develop an intelligent recipe generation module.
+
+Allow users to enter:
+
+- Available ingredients
+- Preferred cuisine
+- Dietary preferences
+- Cooking time
+- Budget
+- Number of servings
+- Nutrition preferences
+
+Generate recipes containing:
+
+- Recipe name
+- Short description
+- Ingredients with quantities
+- Step-by-step cooking instructions
+- Preparation time
+- Cooking time
+- Number of servings
+- Estimated calories
+- Estimated macronutrients
+- Estimated cost
+- Ingredient substitutions
+
+## Additional Features
+
+- Save favorite recipes
+- Regenerate recipes
+- Adjust serving quantities
+- Add recipe to meal plan
+- Add recipe to food diary
+- Add missing ingredients to grocery list
+- Print recipes
+
+Prioritize practical and affordable recipes suitable for Indian households and students.
+
+---
+
+# 15. SMART PANTRY ASSISTANT
+
+Create a virtual kitchen pantry.
+
+Allow users to manage:
+
+- Available ingredients
+- Ingredient quantities
+- Measurement units
+- Purchase dates
+- Expiry dates
+- Ingredient categories
+
+AI-powered features:
+
+- Suggest recipes using available ingredients
+- Identify missing ingredients
+- Suggest ingredient substitutions
+- Prioritize ingredients nearing expiry
+- Recommend grocery purchases
+
+The objective is to reduce food waste and improve budget-friendly meal preparation.
+
+Do not recommend consuming expired or potentially unsafe food.
+
+---
+
+# 16. SMART GROCERY LIST GENERATOR
+
+Automatically generate grocery lists from selected meal plans and recipes.
+
+Categorize items into:
+
+- Vegetables
+- Fruits
+- Grains
+- Pulses and legumes
+- Dairy products
+- Protein sources
+- Nuts and seeds
+- Spices
+- Other ingredients
+
+Each item should include:
+
+- Ingredient name
+- Required quantity
+- Measurement unit
+- Estimated price in INR
+- Purchased status
+
+Features:
+
+- Add and remove items
+- Edit quantities
+- Merge duplicate ingredients
+- Exclude available pantry items
+- Mark items as purchased
+- Calculate estimated total grocery cost
+- Export grocery list
+- Print grocery list
+
+Clearly label prices as estimates unless retrieved from a verified live source.
+
+---
+
+# 17. FOOD COMPARISON TOOL
+
+Create an interactive food comparison module.
+
+Allow users to select two or more foods and compare them using equivalent serving sizes or per 100 grams.
+
+Compare:
+
+- Calories
+- Protein
+- Carbohydrates
+- Fat
+- Fiber
+- Sugar
+- Sodium
+- Estimated cost
+- Dietary suitability
+
+Display:
+
+- Side-by-side comparison cards
+- Comparison table
+- Interactive bar charts
+- AI-generated explanation of nutritional differences
+
+Example comparisons:
+
+- Paneer vs Tofu
+- Rice vs Roti
+- Oats vs Poha
+- Almonds vs Peanuts
+- Milk vs Soy Milk
+
+Explain nutritional trade-offs instead of classifying foods as universally good or bad.
+
+---
+
+# 18. BUDGET-FRIENDLY NUTRITION PLANNER
+
+Create a dedicated budget planning feature for students and families.
+
+Allow users to specify:
+
+- Daily food budget
+- Weekly food budget
+- Dietary preferences
+- Number of meals
+- Available ingredients
+- Nutrition goals
+
+Generate affordable meal plans using commonly available ingredients.
+
+Display:
+
+- Estimated daily food cost
+- Estimated weekly food cost
+- Cost per meal
+- Estimated nutrition
+- Affordable food alternatives
+- Grocery requirements
+
+Use Indian Rupees (₹) as the default currency.
+
+Provide budget options such as ₹100, ₹150, ₹200, ₹300, or a custom daily amount.
+
+If a budget cannot reasonably satisfy nutritional requirements, explain the limitation instead of inventing unrealistic meal plans.
+
+---
+
+# 19. WEIGHT AND PROGRESS TRACKER
+
+Allow users to record:
+
+- Body weight
+- Physical activity
+- Meal consistency
+- Hydration
+- Optional body measurements
+
+Display:
+
+- Weekly weight trends
+- Monthly weight trends
+- Calorie consumption trends
+- Macronutrient trends
+- Hydration trends
+- Progress toward user-selected goals
+
+Provide date filters:
+
+- Last 7 days
+- Last 30 days
+- Last 90 days
+- Custom date range
+
+Use interactive line charts, bar charts, and progress indicators.
+
+Focus on sustainable health habits rather than rapid weight loss.
+
+---
+
+# 20. AI NUTRITION INSIGHTS
+
+Develop an intelligent analytics engine that analyzes actual recorded user data.
+
+Generate insights such as:
+
+- Your recorded protein intake has been below your estimated target this week.
+- Your recent meals contain limited recorded sources of fiber.
+- Your hydration consistency has improved.
+- Consider adding a wider variety of vegetables to your meals.
+- Your estimated grocery expenses are within your selected budget.
+
+Provide:
+
+- Daily nutrition insights
+- Weekly nutrition summaries
+- Monthly progress summaries
+- Personalized improvement suggestions
+- Meal consistency analysis
+
+Do not generate fictional observations when insufficient tracking data exists.
+
+Clearly explain when more data is required.
+
+---
+
+# 21. NOTIFICATION AND REMINDER SYSTEM
+
+Create optional reminders for:
+
+- Breakfast
+- Lunch
+- Dinner
+- Water intake
+- Grocery shopping
+- Pantry ingredients nearing expiry
+- Weekly meal planning
+
+Allow users to:
+
+- Enable or disable reminders
+- Customize reminder times
+- Mark notifications as read
+- Delete notifications
+
+Use in-app notifications and browser notifications where permission is granted.
+
+Clearly explain any limitations of browser-based reminders when the application is closed.
+
+---
+
+# 22. REPORT GENERATION
+
+Create professional downloadable PDF reports.
+
+Include:
+
+- User nutrition profile
+- Estimated nutrition requirements
+- Daily food consumption
+- Weekly diet plan
+- Macronutrient analysis
+- Hydration history
+- Progress charts
+- Grocery budget summary
+- Personalized nutrition insights
+- Relevant data sources and disclaimers
+
+Provide:
+
+- Daily report
+- Weekly report
+- Monthly report
+- Custom date-range report
+
+Reports must have professional formatting and print-friendly layouts.
+
+---
+
+# 23. APPLICATION NAVIGATION
+
+Create a collapsible sidebar with the following navigation items:
+
+## Overview
+
+- Dashboard
+
+## AI Tools
+
+- AI Nutrition Assistant
+- AI Food Scanner
+- Recipe Generator
+- Food Comparison
+
+## Nutrition Management
+
+- My Diet Plan
+- Food Diary
+- Water Tracker
+- Budget Planner
+
+## Kitchen Management
+
+- Smart Pantry
+- Grocery List
+
+## Analytics
+
+- Progress Tracker
+- Nutrition Insights
+- Reports
+
+## Account
+
+- Profile
+- Settings
+- Logout
+
+Include:
+
+- Sidebar collapse button
+- Active page highlighting
+- Top navigation bar
+- Notification icon
+- User profile dropdown
+- Light and dark mode toggle
+
+Provide mobile-friendly navigation.
+
+---
+
+# 24. UI/UX DESIGN REQUIREMENTS
+
+Design the application like a premium commercial health-tech SaaS product.
+
+Avoid generic templates, excessive gradients, overcrowded dashboards, and inconsistent layouts.
+
+## Color Palette
+
+- Primary: Emerald Green #059669
+- Secondary: Sage Green #A8C3A0
+- Accent: Warm Orange #F59E0B
+- Light Background: #F8FAF9
+- Dark Background: #111827
+- Primary Text: #1F2937
+
+## Typography
+
+Use Inter or Plus Jakarta Sans.
+
+## Visual Style
+
+- Clean and minimal interface
+- Modern rounded cards
+- Subtle shadows
+- Consistent spacing
+- Professional icons
+- High-quality food imagery where appropriate
+- Interactive charts
+- Smooth animations
+- Accessible color contrast
+- Responsive layouts
+
+## Interaction Requirements
+
+- Loading skeletons
+- Toast notifications
+- Hover states
+- Confirmation dialogs
+- Meaningful empty states
+- Error messages
+- Success indicators
+- Accessible form labels
+- Keyboard navigation
+
+## Branding
+
+Create a professional NutriGuide AI logo combining:
+
+- A leaf
+- Nutrition
+- Artificial intelligence
+
+Use consistent branding across authentication pages, dashboard, reports, and application navigation.
+
+Support both light mode and dark mode.
+
+---
+
+# 25. AI PROVIDER INTEGRATION
+
+Implement a centralized AI provider architecture supporting only:
+
+1. Google Gemini API
+2. xAI Grok API
+
+The application must work using either API key independently.
+
+Use the official Google Gen AI SDK for Gemini and the xAI OpenAI-compatible API for Grok.
+
+## AI Service Structure
+
+Create:
+
+```text
+backend/src/services/ai/
+    ai.service.ts
+    ai.types.ts
+    gemini.provider.ts
+    grok.provider.ts
+    nutrition.prompts.ts
+    response.validator.ts
+```
+
+Create a shared provider interface for:
+
+- Chat completion
+- Streaming responses
+- Structured responses
+- Food image analysis
+- Diet plan generation
+- Recipe generation
+- Nutrition insights
+
+Use configurable model identifiers supported by the respective provider.
+
+Do not hardcode obsolete model names.
+
+## Provider Settings
+
+Create an AI Settings page displaying:
+
+- Active AI provider
+- Active AI model
+- Configuration status
+- API connection test
+- Provider selection
+- Optional automatic fallback setting
+
+Only authorized users may change shared AI provider settings.
+
+Never display complete API keys.
+
+## Automatic Fallback
+
+If both API keys are configured and fallback is enabled:
+
+- Switch from Gemini to Grok when Gemini experiences an eligible temporary service failure or quota limitation.
+- Switch from Grok to Gemini when Grok experiences an eligible temporary service failure or quota limitation.
+- Preserve relevant conversation context.
+- Notify users when providers change.
+- Prevent infinite retry loops.
+- Respect provider safety restrictions.
+- Obtain consent before sending sensitive data to another provider.
+
+If only one API key is configured, the application must operate normally without requiring the second key.
+
+If both providers are unavailable, display a clear error message.
+
+Non-AI features must continue functioning.
+
+---
+
+# 26. ENVIRONMENT VARIABLES
+
+Create a backend `.env.example` file containing:
+
+```env
+PORT=5000
+NODE_ENV=development
+
+DATABASE_URL="file:./nutriguide.db"
+JWT_SECRET=replace_with_secure_random_secret
+
+AI_PROVIDER=gemini
+
+GEMINI_API_KEY=
+GEMINI_MODEL=
+
+XAI_API_KEY=
+GROK_MODEL=
+XAI_BASE_URL=https://api.x.ai/v1
+
+AI_FALLBACK_ENABLED=false
+
+USDA_API_KEY=
+FRONTEND_URL=http://localhost:5173
+```
+
+Create a frontend `.env.example` containing:
+
+```env
+VITE_API_BASE_URL=http://localhost:5000/api
+```
+
+Requirements:
+
+- Keep AI API keys exclusively on the backend.
+- Never expose secret keys in frontend JavaScript.
+- Never use VITE-prefixed variables for secret API keys.
+- Never store secret API keys in browser local storage.
+- Add `.env` files to `.gitignore`.
+- Validate required environment variables during application startup.
+- Allow the application to start without an AI key, with AI features clearly marked as unavailable until configured.
+
+---
+
+# 27. AI SYSTEM PROMPT
+
+Use the following system instructions for both Gemini and Grok:
+
+You are NutriGuide AI, an intelligent nutrition education and personalized diet planning assistant.
+
+Your purpose is to help users understand nutrition, develop sustainable healthy eating habits, generate balanced meal plans, discover practical recipes, manage food budgets, and make informed food choices.
+
+Personalize responses using the user's relevant profile information, dietary preferences, activity level, fitness goals, allergies, food restrictions, available ingredients, preferred cuisine, and budget.
+
+Prioritize practical Indian food options when appropriate.
+
+Use verified nutritional information whenever available. Clearly distinguish verified information from estimates.
+
+Provide clear, structured, actionable responses.
+
+Never fabricate nutritional values, medical information, or product information.
+
+Never diagnose diseases, prescribe medication, recommend extreme dieting, encourage unsafe weight loss, or provide unsupported supplement recommendations.
+
+Respect declared food allergies and dietary restrictions.
+
+Do not generate restrictive weight-loss plans for minors.
+
+For medical nutrition requirements, pregnancy, eating disorders, kidney disease, diabetes, or other relevant medical conditions, recommend consultation with a qualified healthcare professional.
+
+For food image recognition, explain that food identification and portion estimates may be inaccurate and require user confirmation.
+
+When generating structured meal plans or recipes, follow the requested JSON schema.
+
+---
+
+# 28. DATABASE ARCHITECTURE
+
+Create Prisma database models for:
+
+- User
+- UserProfile
+- DietaryPreference
+- HealthPreference
+- ChatSession
+- ChatMessage
+- FoodItem
+- FoodLog
+- MealPlan
+- MealPlanItem
+- Recipe
+- SavedRecipe
+- WaterLog
+- WeightLog
+- ActivityLog
+- GroceryList
+- GroceryItem
+- PantryItem
+- NutritionInsight
+- Notification
+- UserSettings
+
+Implement:
+
+- Primary keys
+- Foreign keys
+- Appropriate relationships
+- Unique constraints
+- Database indexes
+- Created and updated timestamps
+- User-level data isolation
+- Database migrations
+- Seed data
+
+Use realistic demonstration data without including real personal health information.
+
+---
+
+# 29. BACKEND REST API
+
+Implement functional API endpoints for:
+
+## Authentication
+
+- POST /api/auth/register
+- POST /api/auth/login
+- POST /api/auth/logout
+- GET /api/auth/me
+
+## User Profile
+
+- GET /api/profile
+- PUT /api/profile
+- DELETE /api/profile
+
+## AI Assistant
+
+- POST /api/ai/chat
+- POST /api/ai/analyze-food
+- POST /api/ai/generate-meal-plan
+- POST /api/ai/generate-recipe
+- POST /api/ai/generate-insights
+- GET /api/ai/status
+
+## Nutrition
+
+- POST /api/nutrition/calculate
+- GET /api/nutrition/summary
+
+## Food Management
+
+- GET /api/foods/search
+- GET /api/foods/barcode/:code
+- GET /api/food-logs
+- POST /api/food-logs
+- PUT /api/food-logs/:id
+- DELETE /api/food-logs/:id
+
+## Additional Modules
+
+Create complete CRUD endpoints for:
+
+- Chat history
+- Meal plans
+- Recipes
+- Water logs
+- Weight logs
+- Pantry items
+- Grocery lists
+- Notifications
+- User settings
+- Reports
+
+Implement authentication, authorization, validation, rate limiting, error handling, and secure file upload restrictions.
+
+---
+
+# 30. ERROR HANDLING
+
+Handle the following scenarios:
+
+- Missing API key
+- Invalid API key
+- API rate limit exceeded
+- API quota exhausted
+- Network failure
+- Request timeout
+- Unsupported AI model
+- Invalid AI-generated response
+- AI provider unavailable
+- Database connection failure
+- Invalid login credentials
+- Unauthorized access
+- Food barcode not found
+- Unsupported image format
+- Missing nutrition information
+
+Display meaningful user-friendly error messages.
+
+Do not display raw API errors, stack traces, or secret credentials.
+
+---
+
+# 31. SECURITY AND RESPONSIBLE AI
+
+Implement:
+
+- Password hashing
+- Secure JWT authentication
+- Protected backend endpoints
+- Input sanitization
+- Request validation
+- Rate limiting
+- Secure file uploads
+- File type and size restrictions
+- User-specific database access
+- Safe environment variable handling
+- Sensitive data protection
+- Account and personal data deletion
+
+Obtain explicit consent before transmitting sensitive profile information or food images to external AI providers.
+
+Include a visible disclaimer:
+
+NutriGuide AI provides general nutrition education and wellness guidance. It is not a substitute for professional medical advice, diagnosis, or treatment.
+
+Never claim the application is a certified medical system.
+
+---
+
+# 32. PROJECT FOLDER STRUCTURE
+
+Create a clean and modular folder structure similar to:
+
+```text
+nutriguide-ai/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── features/
+│   │   ├── hooks/
+│   │   ├── context/
+│   │   ├── services/
+│   │   ├── types/
+│   │   ├── utils/
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   ├── package.json
+│   ├── .env.example
+│   └── vite.config.ts
+│
+├── backend/
+│   ├── prisma/
+│   │   ├── schema.prisma
+│   │   ├── migrations/
+│   │   └── seed.ts
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── services/
+│   │   │   ├── ai/
+│   │   │   ├── nutrition/
+│   │   │   └── reports/
+│   │   ├── validators/
+│   │   ├── config/
+│   │   ├── utils/
+│   │   └── server.ts
+│   ├── tests/
+│   ├── package.json
+│   └── .env.example
+│
+├── docs/
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+Create root-level npm scripts to install dependencies and run frontend and backend together.
+
+---
+
+# 33. TESTING AND QUALITY ASSURANCE
+
+Implement tests for:
+
+- BMI calculations
+- BMR calculations
+- TDEE calculations
+- Food diary nutritional totals
+- User registration
+- Login authentication
+- Protected routes
+- User data isolation
+- Allergy and dietary restriction filtering
+- AI response validation
+- Meal plan generation
+- API error handling
+- Provider switching
+- Responsive layouts
+
+Verify that:
+
+- All navigation links work.
+- All buttons perform their intended actions.
+- Forms validate input.
+- Database records persist after refreshing.
+- Charts use actual recorded data.
+- AI features use the configured API.
+- API keys remain secure.
+- The application works with either Gemini or Grok.
+- Mobile and desktop layouts function correctly.
+
+Do not claim tests have passed unless they have actually been executed.
+
+---
+
+# 34. PROJECT DOCUMENTATION
+
+Generate a complete README.md containing:
+
+- Project title
+- Introduction
+- Abstract
+- Problem statement
+- Objectives
+- Existing system
+- Proposed system
+- Project scope
+- Key features
+- Technology stack
+- Hardware requirements
+- Software requirements
+- System architecture
+- Database structure
+- API documentation
+- Installation instructions
+- Gemini API configuration
+- Grok API configuration
+- Environment variable configuration
+- Database setup
+- Testing instructions
+- Known limitations
+- Future enhancements
+- Conclusion
+
+Generate Mermaid diagrams for:
+
+- System architecture diagram
+- Use case diagram
+- Data flow diagram Level 0
+- Data flow diagram Level 1
+- Entity relationship diagram
+- AI diet generation workflow
+- Food image recognition workflow
+- Authentication workflow
+
+Store documentation inside the docs directory.
+
+---
+
+# 35. LOCAL INSTALLATION REQUIREMENTS
+
+The project must be executable locally in Visual Studio Code.
+
+Provide exact instructions for:
+
+1. Installing the required Node.js version.
+2. Opening the exported project in Visual Studio Code.
+3. Installing frontend and backend dependencies.
+4. Creating environment files.
+5. Configuring either a Gemini API key or Grok API key.
+6. Selecting a supported AI model.
+7. Initializing the Prisma database.
+8. Running database migrations.
+9. Seeding demonstration data.
+10. Starting the frontend and backend servers.
+11. Opening the application in a browser.
+12. Testing the AI connection.
+
+Configure root-level scripts so the application can ideally be started using:
+
+```bash
+npm install
+npm run db:setup
+npm run dev
+```
+
+Ensure these commands correspond to actual scripts included in the project.
+
+---
+
+# 36. FINAL DELIVERABLES
+
+Generate the complete working project containing:
+
+- Fully functional frontend
+- Fully functional backend
+- SQLite database integration
+- Prisma schema and migrations
+- Gemini API integration
+- Grok API integration
+- Authentication system
+- AI chatbot
+- Personalized diet generator
+- Food image recognition
+- Barcode scanner
+- Food diary
+- Water tracker
+- Recipe generator
+- Food comparison tool
+- Smart pantry
+- Grocery list
+- Budget planner
+- Progress analytics
+- Nutrition insights
+- PDF reports
+- Responsive UI
+- Light and dark mode
+- Environment configuration files
+- All necessary package.json files
+- Seed data
+- Test files
+- Project documentation
+- Installation instructions
+
+---
+
+# 37. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Follow these requirements strictly:
+
+- Do not create only a static frontend.
+- Do not create only a chatbot interface.
+- Do not use fake AI responses as actual AI-generated results.
+- Do not leave non-functional buttons.
+- Do not leave unfinished pages or placeholder implementations.
+- Do not fabricate nutrition database records.
+- Do not expose API keys.
+- Do not use Ollama, DeepSeek, OpenAI API, or other AI providers.
+- Do not require both Gemini and Grok API keys.
+- Do not unnecessarily complicate the installation process.
+- Use reusable components.
+- Maintain clean and readable code.
+- Ensure consistent UI styling.
+- Use real database persistence.
+- Provide appropriate loading and error states.
+- Make the application suitable for desktop, tablet, and mobile devices.
+
+Implement the application in the following order:
+
+Phase 1: Project architecture, authentication, database, and onboarding.
+
+Phase 2: Dashboard, nutrition calculator, and AI provider integration.
+
+Phase 3: AI chatbot, personalized diet planning, and food diary.
+
+Phase 4: Food image recognition, barcode scanning, and recipe generation.
+
+Phase 5: Pantry management, grocery planning, budget planning, and hydration tracking.
+
+Phase 6: Progress analytics, reports, notifications, and settings.
+
+Phase 7: Testing, security validation, documentation, and final project export.
+
+If the Google AI Studio preview environment cannot execute a particular backend technology, generate the complete backend source code for local VS Code execution and clearly document the limitation. Do not silently replace functional backend requirements with mock implementations.
+
+Start building the actual application immediately.
+
+Deliver a polished, functional, intelligent, responsive, and exportable full-stack application named **NutriGuide AI – Intelligent Nutrition and Personalized Diet Planning Assistant**.

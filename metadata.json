@@ -1,0 +1,6 @@
+{
+  "name": "NutriGuide AI",
+  "description": "Intelligent nutrition and personalized diet planning assistant featuring AI meal planning, food scanning, barcode lookup, Indian nutrition tracking, pantry & grocery management, and budget-friendly analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
