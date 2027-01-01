@@ -124,14 +124,7 @@ export function LandingPage() {
               >
                 Create Free Account <ArrowRight className="w-4 h-4" />
               </Link>
-              <button
-                type="button"
-                onClick={handleTryDemo}
-                disabled={demoLoading}
-                className="px-5 py-3 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:bg-white dark:hover:bg-slate-800 transition-colors whitespace-nowrap"
-              >
-                {demoLoading ? 'Opening Demo...' : 'Try Demo Mode'}
-              </button>
+            
               {!user && (
                 <Link
                   to="/auth?mode=login"
